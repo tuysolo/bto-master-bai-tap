@@ -8,6 +8,7 @@ Bài tập và file nộp của lớp Build to Own Master. Sản phẩm làm bà
 | 2 | Ngách sâu · đối thủ · mô hình giá và đóng gói | `tuan-02/mo-hinh-gia.md` | Giá là gợi ý, còn 3 chỗ chờ quyết và chưa hỏi giá 3 người thật |
 | 3, bài 1 | Bảng đối thủ · dùng thử · bóc giá · 3-6 cách thu | `tuan-03/bai-1-phan-tich-doi-thu.md` · `tuan-03/boc-gia-3-doi-thu.md` | Còn thiếu dùng thử 6 đối thủ |
 | 4 | Spec · user flow · mockup bấm được | `tuan-04/nop-bai.md` (link nộp) · `tuan-04/spec-rut-gon.md` · `tuan-04/FLOW.html` · `tuan-04/mockup/` | Đủ ba món |
+| 5 | Side project cá nhân · dự án nhóm | `tuan-05/nop-bai.md` (link nộp) | Đã nộp 29/11/2026 |
 | 6, bài 1 | 10 workflow phân phối: nội dung → lead → dùng thử → mua hàng/meeting | `tuan-06/bai-1-10-workflow.pdf` (có ảnh) · `tuan-06/bai-1-10-workflow.md` (chữ) | Đủ 10 workflow, đã chọn cách làm thử cho LessonInk (05/12/2026) |
 
 Bài luận Product Thesis (buổi 3, bài 2) nộp riêng bằng Google Doc, không lưu ở đây.
