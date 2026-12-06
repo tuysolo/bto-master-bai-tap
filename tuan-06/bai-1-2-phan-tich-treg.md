@@ -72,6 +72,8 @@ Khi LessonInk có nhiều thể loại video cho nhiều nhóm (giáo viên, ng�
 
 Đối chiếu spec v3.1: Phase 1 ghi "không API, cổng agent", còn mục "Sau này" có "API, MCP". Phase 1 đã có mầm của ý này ở mục 4.5 (một câu lệnh mẫu tiếng Việt kèm nút Chép). Ý này thuộc giai đoạn sau MVP.
 
+**Rule giữ lại:** bước thu lead tốt nhất là bước nối sản phẩm vào công cụ người dùng đang dùng hằng ngày (ở treg là dán một dòng lệnh vào agent), vì sau bước đó họ không cần quay lại trang web nữa.
+
 ## Nguồn
 
 - Đề bài: bài 1.2 tuần 6 của lớp
