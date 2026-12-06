@@ -11,7 +11,7 @@ Bài tập và file nộp của lớp Build to Own Master. Sản phẩm làm bà
 | 5 | Side project cá nhân · dự án nhóm | `tuan-05/nop-bai.md` (link nộp) | Đã nộp 29/11/2026 |
 | 6, bài 1 | 10 workflow phân phối: nội dung → lead → dùng thử → mua hàng/meeting | `tuan-06/bai-1-10-workflow.pdf` (có ảnh) · `tuan-06/bai-1-10-workflow.md` (chữ) | Đủ 10 workflow, đã chọn cách làm thử cho LessonInk (05/12/2026) |
 | 6, bài 1.2 | Phân tích treg.to: sản phẩm làm gì · 5 use case có ảnh · free → lead → trả phí · cách định giá · 1 ý cho LessonInk | `tuan-06/bai-1-2-phan-tich-treg.pdf` (có ảnh) · `tuan-06/bai-1-2-phan-tich-treg.md` (chữ) · file trợ lý AI xuất: `tuan-06/bai-1-2-agent-facebook-ads-video-ai.md`, `tuan-06/bai-1-2-agent-tiktok-whiteboard.md` | Đủ 2 lần chạy thật có ảnh kèm ngày, 5 use case có ảnh (05/12/2026) |
-| 6, bài 3 | Làm theo nhóm: một trang cho vai Designer (việc của vai · framework · flow · công cụ và lý do · điểm bàn giao) | `tuan-06/bai-3-quy-trinh-vai-designer.md` · skill nhóm tự viết `tuan-06/bai-3-skill-lessonink-ui/` | Đủ 5 mục; điểm bàn giao chờ nhóm chốt ở buổi pitch (05/12/2026) |
+| 6, bài 3 | Làm theo nhóm: một trang cho vai Designer (việc của vai · framework · flow · công cụ và lý do · điểm bàn giao) | `tuan-06/bai-3-quy-trinh-vai-designer.md` · skill nhóm tự viết `tuan-06/bai-3-action-design-skill/` | Đủ 5 mục; điểm bàn giao chờ nhóm chốt ở buổi pitch (05/12/2026) |
 
 Bài luận Product Thesis (buổi 3, bài 2) nộp riêng bằng Google Doc, không lưu ở đây.
 

@@ -1,9 +1,9 @@
 ---
-name: lessonink-ui
+name: action-design-skill
 description: Làm ba việc giao diện cho vai Designer của LessonInk, gồm phác vài cách bố trí cho một màn, dựng hoặc sửa màn đó trong mockup, và rà một màn đã dựng để ra bảng điểm cùng danh sách chỗ cần sửa. Dùng khi nói "phác vài hướng cho màn", "dựng màn này", "thiết kế màn", "sửa giao diện", "thêm trạng thái cho màn", "giao diện còn AI quá", "rà màn này", "chấm màn", "so bản code với mockup", "danh sách chỗ lệch", "màn này đủ trạng thái chưa", "design this screen", "redesign", "review UI", "audit this screen", "design critique". Không dùng khi dựng cả bộ mockup lần đầu từ spec (dùng master-clickable-mockup), khi vẽ sơ đồ luồng (dùng master-user-flow), hay khi review logic code không thuộc giao diện.
 ---
 
-# /lessonink-ui
+# /action-design-skill
 
 Một skill cho mọi việc giao diện của LessonInk sau khi đã có spec và mockup. Đầu vào là tên một màn và một trong ba việc. Đầu ra tuỳ việc: một bản phác để chọn, một màn đã dựng trong mockup, hoặc một báo cáo rà.
 
@@ -79,6 +79,7 @@ Chỗ spec và danh sách này để trống về **hình thức** (bố cục, 
 
 | Ngày | Chuyện gì xảy ra | Đã sửa gì |
 |---|---|---|
+| 06/12/2026 | Designer đổi tên skill theo tên nhóm | Đổi tên skill từ `lessonink-ui` thành `action-design-skill`; nội dung giữ nguyên |
 | 04/12/2026 | Rà cả mockup thật bằng 6 agent mới (7 nhóm, 44 trạng thái, 0 P0, 16 P1; không agent nào sửa file có sẵn). Mức P1 chưa đều tay: cùng lỗi xoá không hỏi lại, hai màn xếp P1, một màn xếp P2. Bốn agent tự chèn script bấm vào bản sao tạm dù skill chưa cho phép | v3.2: bảng "Ca hay gặp" để xếp mức đều tay, cho phép script tự bấm trên bản sao tạm kèm ba nhãn bằng chứng, định nghĩa đường đi chính cho khung nổi và màn không có trạng thái trống, phạm vi cho trạng thái con không có mã và khung chung, quy ước chụp ảnh, lệch chung ghi một lần. Chạy lại màn Video bằng bản này: lỗi xoá video và các ca khác đều dẫn đúng dòng của bảng; còn 6 chỗ phải đoán, đã sửa nốt (đường đi chính gồm trạng thái riêng, danh sách phải chọn, lỗi hành vi không đổi cột, dọn file tạm) |
 | 04/12/2026 | Chạy thử skill gộp bằng ba agent mới trên màn Video của tôi: cả ba chọn đúng việc; ca rà không đổi file nào (mã băm trước và sau giống nhau); mỗi ca báo 10 chỗ phải đoán | v3.1: lời nào thuộc việc nào, tên file kế hoạch theo mã màn và không ghi đè, kế hoạch rút gọn cho sửa nhỏ, yêu cầu chung chung thì tự nêu chỗ yếu, bẫy 390 px cho việc dựng, mục chưa kiểm không ghi là đạt, cách xếp hạng khi spec để trống, dữ liệu mẫu trái spec, cách đếm bảng khớp |
 | 04/12/2026 | Sản phẩm đổi tên từ Vẽ Giảng sang LessonInk | Đổi tên skill từ `ve-giang-ui` thành `lessonink-ui`; nội dung giữ nguyên |

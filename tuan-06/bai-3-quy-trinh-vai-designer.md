@@ -1,6 +1,6 @@
 # Vai Designer của LessonInk: quy trình một trang
 
-Nhóm ActionTeam BTO · Bài 3 tuần 6 · Người viết: Designer · bản 05/12/2026, chờ nhóm duyệt · Skill nhóm tự viết: [bai-3-skill-lessonink-ui](bai-3-skill-lessonink-ui/SKILL.md)
+Nhóm ActionTeam BTO · Bài 3 tuần 6 · Người viết: Designer · bản 05/12/2026, chờ nhóm duyệt · Skill nhóm tự viết: [bai-3-action-design-skill](bai-3-action-design-skill/SKILL.md)
 
 ## 1. Việc của vai
 
@@ -42,7 +42,7 @@ Nhóm đã đi một vòng cho 5 màn đầu (ticket ACT-30). Còn thiếu: bư�
 | Bước | Công cụ | Làm gì cho LessonInk | Vì sao chọn |
 |---|---|---|---|
 | 1 | `master-user-flow` | Giữ sơ đồ luồng của 5 màn | Skill của lớp, cả nhóm đã có; ra một file mở bằng trình duyệt |
-| 2, 4, 5 | `lessonink-ui` (nhóm tự viết) | Phác 2 tới 3 cách bố trí, dựng đúng kiểu đã chọn, chấm một màn và ra danh sách chỗ cần sửa | Viết lại từ ý tưởng của frontend-design (Anthropic) và Impeccable; hai bản gốc dành cho mọi sản phẩm, nhóm chỉ giữ phần dùng được và thêm kiểu riêng của LessonInk, không cài bản gốc |
+| 2, 4, 5 | `action-design-skill` (nhóm tự viết) | Phác 2 tới 3 cách bố trí, dựng đúng kiểu đã chọn, chấm một màn và ra danh sách chỗ cần sửa | Viết lại từ ý tưởng của frontend-design (Anthropic) và Impeccable; hai bản gốc dành cho mọi sản phẩm, nhóm chỉ giữ phần dùng được và thêm kiểu riêng của LessonInk, không cài bản gốc |
 | 4 | `master-clickable-mockup`, một file HTML không framework | Mockup 44 tình huống; gửi link là mở đúng tình huống | Không cần cài gì, Builder và người bấm thử mở được ngay |
 | Mọi bước | Linear, repo GitHub riêng của nhóm | Ticket duyệt từng màn; spec, luồng, mockup để một chỗ | Nhóm đang dùng sẵn, không thêm công cụ mới |
 
